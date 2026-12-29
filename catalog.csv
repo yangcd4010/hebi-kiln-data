@@ -1,0 +1,123 @@
+﻿类别,图表或小节,内容,相对路径,数据行数或工作表数,文件字节数,SHA256
+学位论文调查,图 1-2、图 1-3及图 D-1,433篇论文的研究对象与分析方法,01-survey/theses.csv,433,105501,0d11fe7cb791317dfe4e7b34d1365e0cc3ccf4189011d07041f4404a83265337
+学位论文调查,表 D-1,研究方法的分期与专业统计,01-survey/by-period.csv,45,3896,70fa19b8a66c3dcf0af8ad9c8e6d7316a06cc53d1d8a6ea7483ac8480da6623d
+学位论文调查,表 1-1,显微观察与元素分析的组合,01-survey/microscopy.csv,92,20317,3db12a06f3ebd2b252faf0439a18f7e12f4899dff8436f2d9e0415be55e7d9bc
+学位论文调查,第1.4.1节及附录D,机器学习和模拟的研究用途,01-survey/ml-and-simulation.csv,39,10830,da289ac12846e9284ce27bc8a5a47cf3f46d1ff4c87af5cd5b9bbcfd64dfc05a
+学位论文调查,第1.4.4节,烧成与装窑研究,01-survey/firing.csv,93,12324,da7839890228c87affcd95b152070bd81cfa17a4b2a9e4c3e138f7fe30289832
+器表测色,表 A-1、A-9,38 个测区与逐次读数、色差和积分条件,02-colour/colour.xlsx,5 张表,235919,c27ecce03af6a696ca1313f5136d1ba5b194311caaeaf7c3f67c270a7b0b9615
+器表测色,2.2.1,反射率原始读数，按采集记录号分列,02-colour/reflectance.csv,1301,516030,6f71ca99386853c78c47fd48533c9c7ae2fb73b0c1cf9399c1be526dd7339ee3
+器表测色,表 A-1、A-9,43 次测量的 CIELAB 坐标，含 5 组首测与重测,02-colour/readings.csv,43,3952,9e927dce39636371474a2842e61ce60f125b3362bb442302d9fa7d84618aa936
+器表测色,表 A-9,三组跨器色差与五组同区复测差,02-colour/colour-difference.csv,8,657,ac66bd92be1a317a0efef536bd21781cea55d3a6937fa2c167cf1e7c53fea27d
+断面与能谱,表 A-2、A-3,29件标本的368条能谱定量记录,03-sections/eds.csv,368,72803,13059f44373b84cfd61e5ad65d4f45796dde5228437a781e7174168420cee3a6
+断面与能谱,表 3-2,28处胎部测区的位置与面积,03-sections/fields.csv,28,3051,421d8e86015c7a3160fd339708788e5ddc4015093360eda44d3575c2ab9de875
+断面与能谱,表 A-8,胎部与浅色测区的差值和单谱误差,03-sections/interfaces.csv,28,4063,5326b2f3c2624110feb86f2b616d96dd642f0ca53476996c5c99fd7b6739a7aa
+断面与能谱,3.2.1,32幅背散射像的取舍依据,03-sections/selection.csv,32,1240,e9051f1d90dc7b7a511c0a7d316228bd64975c44fb5024f27c57543afdeea01c
+断面与能谱,表 3-1,23 处胎部测框与原图坐标的对应,03-sections/registration.csv,23,7671,dc62fed83041b266c991fd6afc52f8586742a332cab9d131f025de7bf413968c
+断面与能谱,图 A-31,HY10 断面层界与灰度、纹理剖面,03-sections/hy10.pdf,,625606,8e60eb2e026c4275bddec8a8f453e2d05769231ff73fe977b57e766ab3353851
+瓷胎孔隙,表 A-6,400个随机点的初判与补判记录,04-pores/point-labels.csv,400,38120,f02bf6537db9d3b9ea8c3e928d5297eab3f7e8325bd6588290f9f583a434305e
+瓷胎孔隙,表 A-6,四幅图400个点的两次判读,04-pores/point-review.csv,400,17621,c326dfb99354090e1dc9687ed921f100b372d5d26690c0a8c2dc1320ce3ca6ca
+瓷胎孔隙,表 3-1,23处胎部测区的孔数与面积占比,04-pores/field-measures.csv,23,4551,11d1bf3e07870849b3e52b5906da9554f2def81e2bdfe260611605da15497f61
+瓷胎孔隙,第3.2节,22件瓷片的胎部可辨孔面积占比,04-pores/sherds.csv,22,1931,796a6356b22c80a41bd0f1362486c0fe69be4eba2f9f39dee31e55242de3a537
+瓷胎孔隙,附录A.4,HY3、HY9等12处重点暗区的判读依据,04-pores/reference-regions.csv,12,1398,f927dd5deb778e820550db8279990da860323c7a4495fbda6c67fd937b826b2c
+瓷胎孔隙,附录A.4,0.8 μm至不足1.0 μm的869处首轮暗区及判读,04-pores/small-regions.csv,869,97395,4b344df1b31bb7d8754fdf435cd1b32fc38e49e9d2bfc11ed1e82354faa04408
+瓷胎孔隙,表 A-7,23处测框的孔径下限、测框边界与难辨区比较,04-pores/field-cutoffs.csv,23,4039,95ca4a7e72208307965c8495733524b2119e639f2a6dc71e9ba98c12fb4baf88
+瓷胎孔隙,第3.2节、表 A-7,22件瓷片的孔径下限、测框边界与难辨区比较,04-pores/cutoffs.csv,22,2689,758f9d1e351a803883c5757f02e573b589b40080be280d4e70bfbac8a5ff565e
+瓷胎孔隙,附录A.4,各视场的灰度界限、平滑参数和面积下限,04-pores/thresholds.csv,23,2792,f683357ad9bbb00dd5317aecf27ac604749de67e6113a908bda7fcf93bc8e6ee
+瓷胎孔隙,附录A.4,仪器标称视场与图示标尺换算对照,04-pores/scale.csv,23,1833,e4b7a72ee250067fee91e2520ff115860e0d8ff9292e5833f156b33458c57a0d
+瓷胎孔隙,附录A.4,原始灰度下随机森林的逐件检验,04-pores/original-predictions.csv,22,792,ad0e5361dcafbc87658437fac29cd3a1e3fa92c255b71f370170114cf892a2be
+瓷胎孔隙,附录A.4,原始灰度下2458处已判暗区的特征与得分,04-pores/features.csv,2458,603978,1f97db2569cc0612c53a557861f802b6a5924ee271e8bf5af323bf3a55291f9b
+瓷胎孔隙,表 3-1,22件瓷片灰度校正前后的判孔结果,04-pores/correction.csv,22,4465,6d7796a93ed6930e49e3de73f3c2ac7b5947278eae88b23e7777bf6b88c2ba9a
+瓷胎孔隙,附录A.4,灰度跨度、最低灰度与各轮校正条件,04-pores/grey-limits.csv,92,14929,99d6c5edff59371f353ed7a21543371474249479ca448ef642603e26ac641387
+瓷胎孔隙,第3.2.2节、附录A.4,4018处暗区的逐区判读与模型得分,04-pores/regions.csv,4018,1233565,aac48ee24aa3cf85117260c539a841aa31b2c52b08386e35c95c503a82a57dea
+瓷胎孔隙,附录 A.4,胎部孔缘与小暗区交互校对,04-pores/inspect.html,,3060760,16416926aec14ec72f3b4c3dd564a0b6593ec0dcb4b46556ba53da2d13a60b08
+瓷胎孔隙,图 3-4,HY9 测框判读与重查,04-pores/hy9.csv,227,70654,3b03ddc57935e9740c8a9ac2cfa4221a5589268d7f82bcccba6ffc6524e95361
+瓷胎孔隙,图 3-4,HY9 逐区判读与轮廓对照,04-pores/hy9.html,,1491431,5ac237fc6f65801b40b047c98686a6e58db2bfa1780c4fd7bf89eaac0d5f87b1
+瓷胎孔隙,图 A-30,QC3和Y3的胎部测框与随机点位,04-pores/random-points.svg,,4102087,5b9008c49cbea6f77b8b8795938c99fae3fdbce0b49ad6c0fa9f156c36375623
+瓷胎孔隙,图 3-5上排,HY5胎部的背散射像与低灰度区,04-pores/hy5.svg,,4343783,406a1fdb7f7312e9992611a3031fddbc9441c68aeaf868b3c0fb70d1d8a37444
+瓷胎孔隙,图 3-5下排,JY胎部的可辨孔与难辨区,04-pores/jy.svg,,4308419,2b6744ff29fc5536023428145f85d1d15724bd97eb89481899166acfe055aed5
+瓷胎孔隙,图 3-4,HY3和HY9的胎部孔隙与HY9灰度校正前后的识别结果,04-pores/hy3-hy9.svg,,10708415,91794491f7006bc21d4266368a108513cd342a8476020c99e6704b580da0537c
+胎粉衍射,图 A-32,第1至10号衍射谱,05-xrd/xrd-01-10.svg,,438551,7b3fbbd108eb8106307d68314645ac4c287458180919213504cdd4f05544d732
+胎粉衍射,图 A-33,第11至20号衍射谱,05-xrd/xrd-11-20.svg,,438320,be3c27bcf08344a0742c42de90cce11ad08b2078e9204ce0d08e66882ce12339
+胎粉衍射,图 A-34,第21至29号衍射谱,05-xrd/xrd-21-29.svg,,394806,78a200025a268fd3537be6b8a9a9064e47b1386be0f2a934a40f2f956797db19
+胎粉衍射,图 3-6至3-8,逐角度原始计数与处理后的相对强度,05-xrd/spectra.csv,2722,991635,3d15e555dd4868252c9b70e410cc0052cf928a24a09ed37d3a6704712c59d1f4
+胎粉衍射,第3.3节、表 7-2,406对胎粉谱形及排除强峰后的比较,05-xrd/paired-patterns.csv,406,14147,b82c3e24ee556b8d7e54c1a07f5b83b5a3c20011e1e00250bb133dee23eb6fb4
+胎粉衍射,表 3-3、3-4,分区峰强与三组取峰条件,05-xrd/phases.csv,29,1332,d6508acfebf040cbf83bf99d76677d677f61c17299f1b4079e5f1ddc0c7eb4c7
+胎粉衍射,表 A-11,各件瓷胎的主要衍射峰位与物相判据,05-xrd/peak-review.csv,29,1889,c680a5dac2266d1a79441cbb922009c12a488cc2f273208c54b6d586c8ee77df
+胎粉衍射,附录A.7,全部峰位、晶面间距与峰强,05-xrd/peaks.csv,782,27778,0fbfd95242ff2f4106463280ff76328f8e8d688bbdfb449ea9c9bd70e5197b4f
+瓷胎比较与测区替换,图 4-1,26件瓷片的325对成分距离、谱形差异与联合距离,06-bodies/distances.csv,325,27103,1f0109d787df3f7381ba9d862c687e91dd76b86ef86a9bed379ed66f35da14e6
+瓷胎比较与测区替换,表 4-1,26件瓷片在三种谱线处理、三种权重下的首选对照,06-bodies/matches.csv,26,1856,1490d9a92e205ee42d20bb0582c5ca878cdf90a9e9bfba32d2cfaad2d7ee470b
+瓷胎比较与测区替换,表 4-1,每件瓷片与其余25件比较的完整名次,06-bodies/ranks.csv,650,24185,f05a8b07bb2d9c54426986817d5b8303ea857e6605af528ac9e7314c7129cebc
+瓷胎比较与测区替换,表 3-2、4.3.3,26 件瓷片的 28 处胎部面谱,06-bodies/body-areas.csv,28,2738,fdf22fdec8790cf778962856fd43ce3ea9ef08f746106fcbc513debf68b12f2b
+瓷胎比较与测区替换,4.3.1,325 对瓷片的分项距离、联合距离与名次,06-bodies/pairs.csv,325,61022,d9314fd3d3ac0ccc4f7cadaf06196bba681922da94cbad6bc2e28f9d12b07de8
+瓷胎比较与测区替换,4.3.3,LY 与 HY1 两处测区分别代入后的排序,06-bodies/area-tests.csv,18,1797,2dde769eb0e126fd4104fbaa400124b5f17e3c9648388e0aeee406c0a265c869
+瓷胎比较与测区替换,4.2.2、4.4,54 种条件下的器物比较,06-bodies/sensitivity.csv,378,30414,246f1c85d88a2d3e104b948e7e6b4d6056d2fc5b838fbdeaa5c246b45fdd9d26
+瓷胎孔隙,3.2.2、附录 A.4,22 件瓷片的可辨孔与难辨区面积排序,04-pores/pore-ranks.csv,22,2272,f8c0190e6d4b81875479463eac0522f88d46cfcdcf30c0273ee633f58d64599b
+瓷胎孔隙,3.2.2、附录 A.4,22 件瓷片的可辨孔与难辨区面积排序复算程序,04-pores/pore-ranks.py,,1940,843b2a0fe15821d949de3ea6ab30d2fded5fecd0fa4d5fd289421172612b3f06
+瓷胎比较与测区替换,4.3.1、4.3.3,替换测区后全组与单件的秩相关系数,06-bodies/correlations.csv,9,845,dff649e634a66d99cd17ae8c8cd6fb8316f36137bec0b6230d2e66aa4d914406
+瓷胎比较与测区替换,4.3.1、4.3.3,替换测区后全组与单件的秩相关系数复算程序,06-bodies/correlations.py,,3428,13e62ea9ea404a503935ee524ba3c188606830a292ccaa194a9d582720404c61
+窑场参照与判别,表 5-4、B-8,四窑各项研究的逐件判别,07-kilns/four-held-out.csv,1596,129785,75ecd1e084ca81136736b32d1b22dc2de343a4adf91acdf92ece1eab253d80f4
+窑场参照与判别,表 5-5,四窑及各研究按件随机划分的预测,07-kilns/random-classifiers.csv,8640,421589,8b4c670fa222280ed083cfabb465b32829e1d9abdf3e7ac0ab1266475ffeafd1
+窑场参照与判别,表 5-5,四窑五种方法按件随机划分的逐件结果,07-kilns/random-predictions.csv,22800,1582940,d2f5b2727dbf879eeaba1e4af30ef85b0989c353719cb7448aa8784c31120b9e
+窑场参照与判别,表 5-6,按研究留出与同窑重分的逐轮结果,07-kilns/study-trials.csv,6183,488535,c1b2ed15a2b490030dba86915e3d1025f7b34a049bae57c032022e6e6273116b
+窑场参照与判别,表 5-6,四窑、六窑和七窑的判别结果,07-kilns/study-summary.csv,6,1131,0988a76d5395c1a639ac86cc9a3b555d914f32d7d2c2021e450b7c7fdef07729
+窑场参照与判别,第5.3.4节,各项研究中误判器物的去向,07-kilns/confusion.csv,203,14919,4be3722b7ba493ea1e36448877d386ff5ca45ae652d294e4564e727fe6fd62b0
+窑场参照与判别,表 5-7,两窑互换检验的逐件预测（对数比）,07-kilns/instrument-clr.csv,348,18815,5b7244f59430f5c5714e526a4fa61f9c01a6f5bd8ebbea309d060985dafb525f
+窑场参照与判别,第5.3.5节,两窑互换检验的逐件预测（归一占比）,07-kilns/instrument-pct.csv,348,21523,a23950f3711a2c78c8f00eeb2f91987073008c5e4a113b5d5f26bdd079ac48f2
+窑场参照与判别,表 B-10,原窑在内与移除原窑后的候选范围,07-kilns/kiln-removal.csv,36,1488,c8dbd8fb04ef2a9a3fdcd6abe8b9aa0dbd32ec73b1a6a9ee0705f9c0c45de3aa
+窑场参照与判别,表 5-8、B-6,鹤壁逐窑距离 · 8 件标本和 19 个窑组,07-kilns/hebi-distances.csv,152,7710,cf716c2fb808a79a3f16104bbf8e0db6444afd3faf86a8a9482000e18e9602b0
+窑场参照与判别,表 B-9,383件参照下去铁、去钙后的最近窑组,07-kilns/oxide-tests.csv,24,5026,92291380a5291f0687a6a235255964e00f3de5bd952b35fce133bd2fab9cb0ab
+窑场参照与判别,表 B-6、B-7,逐件留一时各窑组的经验范围与八件鹤壁瓷胎的距离,07-kilns/group-limits.csv,304,53199,c775dbcd8a61336e7b76b5a17e63fdc4b768a4ebc8f2f831e4aafdb51ff1bc50
+窑场参照与判别,表 B-11,438件参照与八件鹤壁瓷胎的六项成分,07-kilns/expanded.csv,446,34810,c63fef761ae7874eb31b4355e165536e82bf107dbb351432065530fa56d9e021
+窑场参照与判别,5.4.1、5.5.2,不同参照条件下的器号和窑组,07-kilns/reference-sets.csv,3582,158270,5bef3c37c8d510f589f3e4f9f13927c97ac73231d00436c22974ae917cd78f51
+窑场参照与判别,第5.5节,装饰瓷的逐件比较,07-kilns/decoration.csv,1744,150630,a6a05d311d1f48f2316334181f5e462d44307b357e65f9969534f629d26cd6ce
+窑场参照与判别,表 5-11,同一器物的胎、釉成分,07-kilns/body-glaze.csv,108,16077,ac8aac53912aa3c10f1cc47b18376c73f7bd58b84ca1f01f6772150c61504eec
+窑场参照与判别,表 5-11、7-2,鹤壁彩瓷与101件胎釉配对器物的距离和排序,07-kilns/paired-ranks.csv,707,79501,e9fdf7dd95d92fa7a9ccb8daa3a743375b1780570d49a8000f9140416530dc1a
+窑场参照与判别,图 5-4、附录 B.2,383 件参照瓷胎的六项组成、主成分坐标与 Ward 分组,07-kilns/regional.csv,383,98792,7a51e616c31eabb62ee3a07676e9c49d6b7edc2e74747c4fb404045da72f6b2b
+窑场参照与判别,表 B-2,东沟 43 件青瓷、钧瓷的组成和分组,07-kilns/donggou.csv,43,10297,1e4f9c3343846ec9e37e43cd930d22e68353c7f71de6a235481e45752ec03769
+Y8 装烧与传热,第6.1.2节,龙窑四个测点的实测温度与模拟结果,08-firing/dragon-kiln.csv,6,357,ab7824532843cc95bb0775779f8b4016ec27069520fe31193f61d6368f4e3e23
+Y8 装烧与传热,第6.1.2节,葫芦窑匣钵上下温差,08-firing/gourd-kiln.csv,7,451,28e28939407360c5b0a141849254abc2f5fdb3caf48f494fb86a3717870effbb
+Y8 装烧与传热,图 6-9、C-23,火膛残柱位置与疏、密两案的柱位坐标,08-firing/pillars.csv,35,2730,8a4d2722e9fda08f85de6f12317a74fe3e6f02136d2ef75e2e17b9293898e009
+Y8 装烧与传热,图 6-13、C-21、C-22,盆垛坐标、东槽净距与垛外缘至挡火墙的距离,08-firing/stacks.csv,92,4827,1ee5a8e086c608b351d33e9e6283178ae53d530d4d074a7a931f279af655101e
+Y8 装烧与传热,附录 C,窑炉计算系列、比较项目与读数时点,08-firing/calculation-series.csv,14,1227,9f50c8e47609f91b6b59d7c4cf055fc4b08245cdeca82731937dc7e13759378b
+Y8 装烧与传热,第6.5节,七档挡火墙高度与装窑疏密,08-firing/wall-heights.csv,14,1983,11d852d9e87d13c67fe2aee93b07fabd1d548ec09b1195421a7b05d69b8e4aea
+Y8 装烧与传热,附录C,短时烟流分时段读数,08-firing/transient.csv,5,3052,10c60e6fc736130b9b60784eb74c45f9269ffba85a0d8cd45009a0b00f956021
+Y8 装烧与传热,第6.6节,三种布局与十二组工况,08-firing/layouts.csv,12,9024,2235dc8740a51a80b134294e9c16135b39833050c051d21f12bc7998dd2352c3
+Y8 装烧与传热,第6.6节,同一位置的温度差,08-firing/temperatures.csv,12,4984,f2d65c1c3211eb5346110a7f6790d8bfe713a2296a39d09ebb09efe4864f7243
+Y8 装烧与传热,附录C,鹤壁市域制瓷地点出处,08-firing/sites.csv,58,2204,24d3022fb631a26611e263f23e660e790019a43eaecc3c0cf0534c169df6c890
+Y8 装烧与传热,表 6-9、6-11、7-2,Y8 模拟条件、烟气流动与大盆受热,08-firing/y8.xlsx,49 张表,2404725,06db2f678e34072b4fe825bd236af8643e5ad3fefc68e77b852eacff3db7bc44
+Y8 装烧与传热,图 6-15,东槽前口三种装法的面元流量,08-firing/flux.csv,4160,382007,7aef4747a3a4ff765091b90da8a804e9c0d67676f68418a52068e898d27e75f3
+Y8 装烧与传热,图 6-21,两种槽形下八处盆位的冷热差,08-firing/spreads.csv,64,10472,279f3341134c06d10bdb7659da02087f98383ed77866430b62b61ce098a4347c
+Y8 窑炉图与器垛布置,图 6-1,Y8窑体构造、装窑与烟气流向示意,09-drawings/6-1.pdf,,451877,09e3fc41b3a71b104c68edca9009edfcf4bcdaf11c93e7541a582d60ec2cc1ad
+Y8 窑炉图与器垛布置,图 6-6,鹤壁集Y8窑体复原平面与中轴纵剖面,09-drawings/6-6.pdf,,428881,2cd6f4e52cd30bc2a2bcb8aa46ae6a5e8983e792f03fa1ec944cf2ee4d8810a2
+Y8 窑炉图与器垛布置,图 6-7,Y8窑室横剖面与窑前、东侧立面复原,09-drawings/6-7.pdf,,455495,4bc05ddf28f582617530ac1b72803b30fe16fd00721c1784baff0785457353bf
+Y8 窑炉图与器垛布置,图 6-8,Y8窑后通口、烟囱与床前双槽复原,09-drawings/6-8.pdf,,263255,3019652992aa0a396e898606886c22825a0ecf6761f3456c3c3a9b810d3ab4fb
+Y8 窑炉图与器垛布置,图 6-9,Y8火膛支柱的两种排法与炉条搭接,09-drawings/6-9.pdf,,265011,e0ea075d3652e6d0beba82386f80c6c41564335f63e013c81d7044df0e5ece17
+Y8 窑炉图与器垛布置,图 6-10,Y8窑床前排垛位与挡火墙的间距,09-drawings/6-10.pdf,,274204,db87edcf40f42039e448d4ab17cf804b2b4be5c61e37ff0949c398856197ec82
+Y8 窑炉图与器垛布置,图 6-13,Y8窑床垛位、装量与传热计算所用的拱线,09-drawings/6-13.pdf,,234348,9ecfe0626008d4999652fbf75b4c84f53fbb488bc043f1995a9d8279bf4154f8
+Y8 窑炉图与器垛布置,图 6-14,墙顶齐床、装八垛时的烟气流动路径,09-drawings/6-14.pdf,,728113,a8aec100ed69457bf1dc5de9ba3ddd2c60803e959b3fddec2d5debed9db9bfa4
+Y8 窑炉图与器垛布置,图 6-15,东槽靠火膛一端的烟气走向,09-drawings/6-15.pdf,,258765,d6d383dc727d028abc4d23759cb08eac7af0531d0e95483d19ef48fc407a0f2c
+Y8 窑炉图与器垛布置,图 6-16,挡火墙高度与东槽烟量的变化,09-drawings/6-16.pdf,,132599,6b70d114149f2b7311457da67b5d12ecbc029a2978683a49ce8e74180b022c74
+Y8 窑炉图与器垛布置,图 6-17,墙顶齐床、中网格下，双槽宽度的东西分配与槽口烟量,09-drawings/6-17.pdf,,225451,9de40139d6d3842723d494fe36aaaa77909c9e30dc711052d4f027bf93752b56
+Y8 窑炉图与器垛布置,图 6-18,三种装量下同侧前后排盆壁的均温差,09-drawings/6-18.pdf,,229972,f4e321134ed400bcad572bd9e4111abaf2922003ee5dff82a48f3241e7997bc6
+Y8 窑炉图与器垛布置,图 6-19,Y8十五垛布置与窑床上方的气温,09-drawings/6-19.pdf,,374839,3e2ad08a595981e818062a82173657b48fce75b40dbb3315d5653bf344273d34
+Y8 窑炉图与器垛布置,图 6-20,两种槽形下中排偏西8号盆的外壁温差分布,09-drawings/6-20.pdf,,265012,e5a8e6ff158f61cd2408d6d951d268f9981c70ac4b65f79204ff992eaa22eb81
+Y8 窑炉图与器垛布置,图 6-21,P1法所得八处盆位的外壁冷热差比较,09-drawings/6-21.pdf,,245506,e4a0ba9f5e5e17496eb0e015fc162733ea6869258cf80c7c9444d365db15c801
+Y8 窑炉图与器垛布置,图 6-22,东槽前口的位置与三种取样方式所得的净流量,09-drawings/6-22.pdf,,320025,d2c5e81620223e165e3fbac21c706f013e12e7bccd348ed49d3ea2172939532d
+Y8 窑炉图与器垛布置,图 C-13,鹤壁集Y8窑炉遗迹平面与纵剖面,09-drawings/C-13.pdf,,277976,d371ff65f2f935b62225f6fcfe96d6036254da858c8aaa10c6d26b59fce4f54c
+Y8 窑炉图与器垛布置,图 C-14,Y8窑床双槽、火膛残柱与遗迹图例,09-drawings/C-14.pdf,,281790,ae22707f479b6a3b72855182ae7e2a8e43ffbd8a68e511145dde778cbb3ab92e
+Y8 窑炉图与器垛布置,图 C-15,Y8窑体复原平面、剖线位置与中轴纵剖面,09-drawings/C-15.pdf,,430176,896122bbf326cd62191a3876a231284638c78ce235ba34908544a4d62a3e7145
+Y8 窑炉图与器垛布置,图 C-16,Y8窑室横剖面、券脚与窑体立面,09-drawings/C-16.pdf,,424524,9a8de8378fee5634c81981a9d4e5ea27a45b548b5c19973c4caf8029c91bb828
+Y8 窑炉图与器垛布置,图 C-17,Y8火膛柱列、炉条试排与模拟炉排,09-drawings/C-17.pdf,,262329,428e98db422e18b2da234b289425af830db74fb840ce400edb62869f46887a66
+Y8 窑炉图与器垛布置,图 C-18,Y8西进风口、炉条支承及炉栅斜剖面,09-drawings/C-18.pdf,,262603,973ddcb703c8496b8696c1486a0a4f5469200376e140983a502aea16fe41db22
+Y8 窑炉图与器垛布置,图 C-19,Y8窑后两处通口与烟囱的平面和纵剖面,09-drawings/C-19.pdf,,259233,35618f7a7c3b97b4098c058f684c896f900e9e545a569e864625c3e3e1ece216
+Y8 窑炉图与器垛布置,图 C-20,Y8挡火墙、吸火槽与前排盆垛,09-drawings/C-20.pdf,,257825,644df6622a0b77d18f3ac586d03b49692696fb1935d687d5931501b9744c7722
+Y8 窑炉图与器垛布置,图 C-21,Y8十五垛与三十二垛的窑床布置,09-drawings/C-21.pdf,,285105,b7a822308976156888188bedded4acb7298675d4ab2ba2211f8efda3e35b36fe
+Y8 窑炉图与器垛布置,图 C-22,Y8四十五垛试排与东槽旁的空隙,09-drawings/C-22.pdf,,249762,6fd341373c13c02f1a6dd274ab029800548f568a7761c4824ac5e2beed80e89f
+Y8 窑炉图与器垛布置,图 C-23,Y8窑床器垛与火膛残柱的位置对照,09-drawings/C-23.pdf,,257533,d02b2b3c7f0721308de81670633b5c21cedc7a529669c10db220441057b59d98
+Y8 窑炉图与器垛布置,图 6-6、6-7、C-15、C-16,复原平面、剖面及立面,09-drawings/plans.pdf,,380204,84b40f9e9f1e05d58d084d5ba81beafee98adb6805720d222c2a5fd3ae2f6668
+Y8 窑炉图与器垛布置,第六章、附录 C,建筑复原平面、剖面及立面,09-drawings/drawing-01.dxf,,496597,0025d5dbb3e0f85b67f624f276c6613bd0dbde34d6bd673627b282285a0e5750
+Y8 窑炉图与器垛布置,第六章、附录 C,窑床器垛与火膛残柱位置对照,09-drawings/drawing-02.dxf,,288184,528b4e03b3a8a60c3cd6a2cf240efaaf71c7775385b991fd3f0e2f577fe4b8df
+Y8 窑炉图与器垛布置,第六章、附录 C,火膛构造与炉条支承,09-drawings/drawing-03.dxf,,372230,86a3b3ca03ccca49fb09aa58a69bd2daaed56043d93338023fe4a751d9a4a1f2
+Y8 窑炉图与器垛布置,第六章、附录 C,窑室构造与装烧复原图,09-drawings/drawing-04.dxf,,378202,d0621e76998c710d1d34a7febf099c095f6b8140cb076e9026be1c2d11e35346
+Y8 窑炉图与器垛布置,第六章、附录 C,窑床前缘与装窑密度比较,09-drawings/drawing-05.dxf,,235057,ab93adf38bf5f485621811b0cca09313e26df9a6ab982812403a30697402b681
+Y8 窑炉图与器垛布置,第六章、附录 C,遗迹平剖面整理图,09-drawings/drawing-06.dxf,,431778,f5bd477170a224ba41b07170bdd77f8ab7ad59d87cb97b61f1db84fa71e5fb65
